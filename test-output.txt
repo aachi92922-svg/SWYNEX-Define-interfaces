@@ -1,0 +1,11 @@
+$ python validate.py practice-data.csv
+Records: 24, accepted: 24, rejected: 0, above threshold: 13
+
+$ python validate.py test-missing.csv
+REJECTED TEST-0001: missing value
+Records: 1, accepted: 0, rejected: 1, above threshold: 0
+
+$ python validate.py test-invalid.csv
+REJECTED TEST-0002: value out of range 0-100
+Records: 1, accepted: 0, rejected: 1, above threshold: 0
+

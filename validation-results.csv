@@ -1,0 +1,4 @@
+case,input,expected,observed,result,evidence
+Normal,practice-data.csv,24 accepted,24 accepted 0 rejected,Pass,test-output.txt
+Missing input,test-missing.csv,rejected: missing value,rejected: missing value,Pass,test-output.txt
+Constraint violation,test-invalid.csv (value 500),rejected: out of range,rejected: value out of range 0-100,Pass,test-output.txt
